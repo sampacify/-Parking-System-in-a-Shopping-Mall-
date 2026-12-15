@@ -50,4 +50,10 @@ typedef struct {
     ParkingStatus status;
 } ParkingRecord;
 
+/* Parking record functions */
+void initializeParking(void);
+void addParkingRecord(ParkingRecord record);
+void freeParkingMemory(void);
+int getParkingCount(void);
+
 #endif
