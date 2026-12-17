@@ -53,7 +53,9 @@ typedef struct {
 /* Parking record functions */
 void initializeParking(void);
 void addParkingRecord(ParkingRecord record);
+int isTicketIDUsed(int ticketID);
 void freeParkingMemory(void);
 int getParkingCount(void);
+void displayParkingRecords(void);
 
 #endif

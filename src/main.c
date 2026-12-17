@@ -166,7 +166,7 @@ int main(void)
                 break;
 
             case 2:
-                printf("Display all parking records selected.\n");
+                displayParkingRecords();
                 break;
 
             case 3:
