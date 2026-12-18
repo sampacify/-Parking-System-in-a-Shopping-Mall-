@@ -57,5 +57,6 @@ int isTicketIDUsed(int ticketID);
 void freeParkingMemory(void);
 int getParkingCount(void);
 void displayParkingRecords(void);
+void searchParkingRecords(void);
 
 #endif

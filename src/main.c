@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include "../include/parking.h"
 
@@ -170,7 +171,7 @@ int main(void)
                 break;
 
             case 3:
-                printf("Search parking records selected.\n");
+                searchParkingRecords();
                 break;
 
             case 4:
