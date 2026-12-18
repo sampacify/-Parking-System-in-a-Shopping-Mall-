@@ -58,5 +58,6 @@ void freeParkingMemory(void);
 int getParkingCount(void);
 void displayParkingRecords(void);
 void searchParkingRecords(void);
+void filterParkingRecords(void);
 
 #endif

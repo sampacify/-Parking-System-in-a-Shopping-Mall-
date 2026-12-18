@@ -1,5 +1,6 @@
-
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 #include "../include/parking.h"
 
 void addNewParkingRecord(void)
@@ -175,7 +176,7 @@ int main(void)
                 break;
 
             case 4:
-                printf("Filter parking records selected.\n");
+                filterParkingRecords();
                 break;
 
             case 5:
